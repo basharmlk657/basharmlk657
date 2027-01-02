@@ -1,5 +1,5 @@
 # About
-Software Dev.<br>Building software where solid backend meets fluid, interactive designs.<br>Ever learning...
+Software Engineer<br>Building software where solid backend meets fluid, interactive designs.<br>Ever learning...
 
 
 # Tech Stack
